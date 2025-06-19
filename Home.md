@@ -5,3 +5,5 @@ Here, you can find other resources I've created to help people with using the SR
 [Tutorials](Tutorials)
 
 [Links](Links)
+
+[Frequently Asked Questions](FAQ)
