@@ -1,6 +1,6 @@
 ### Which of your plugins are "must-haves?"
 
-The following plugins _strictly_ improve your game with no downsides.
+The following plugins _strictly_ improve your game with no downsides. Any individual features you don't like can be disabled in their respective config files.
 
 - Animation Easing
   - Required for some of my other "must-have" plugins for clean animation easing effects. On its own, it adds a swipe-in effect for various menus and UI elements.
