@@ -1,4 +1,4 @@
 Here, you can find other resources I've created to help people with using the SRPG Studio software.
 
-[Documentation](.Documentation)
-[Tutorials](.Tutorials)
+[Documentation](Documentation)
+[Tutorials](Tutorials)
